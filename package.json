@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
   "engines": {
     "node": "22.14.0"
+=======
+  "engines" : {
+    "node":"22.14.0"
+>>>>>>> bb22f0953aa625c754251337e1c44275ecc002f1
   },
   "name": "majorproject",
   "version": "1.0.0",
